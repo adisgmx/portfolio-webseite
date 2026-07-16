@@ -1,0 +1,15 @@
+# Konfigurationsdateien mit Passwörtern
+config.php
+
+# System- und Cache-Ordner
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# IDE-Ordner
+.vscode/
+.idea/
+
+# Windows
+desktop.ini
